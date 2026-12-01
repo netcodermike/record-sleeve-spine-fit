@@ -1,0 +1,12 @@
+{
+  "panelWidthMm": 315,
+  "panelHeightMm": 315,
+  "spineMm": 8,
+  "closureFlapMm": 12,
+  "topFlapMm": 12,
+  "bottomFlapMm": 12,
+  "bleedMm": 4,
+  "stockWidthMm": 665,
+  "stockHeightMm": 355,
+  "stockEdgeMarginMm": 5
+}
